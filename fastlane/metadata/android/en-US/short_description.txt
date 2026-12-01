@@ -1,0 +1,1 @@
+Months and total interest from balance, rate and payment.

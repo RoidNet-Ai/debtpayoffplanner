@@ -1,0 +1,5 @@
+Debt Payoff Planner simulates a payoff month by month.
+
+Enter the balance, an annual rate and a monthly payment. Each month adds interest at one twelfth of the annual rate, rounded to the hundredth, then subtracts the payment; the final month takes only what remains. The sample balance of 12,000.00 at 18.00 per cent with 400.00 a month shows the months, the total paid and the total interest, and a payment at or below the interest is called out as no payoff.
+
+The rate is an editable placeholder; read the real agreement. Fees, penalties, variable rates and new spending are outside the model. Eight original EN+AR worked lessons. Offline, no account. Arabic unreviewed by a native speaker.
